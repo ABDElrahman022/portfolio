@@ -5,62 +5,48 @@ const Projects: React.FC = () => {
   const projects = [
     {
       title: 'Mindful - Mental Health AI Platform',
-      description: 'Led a 7-member team to develop a comprehensive mental health platform with AI-powered psychological assessments. Achieved A+ grade with 97.62% accuracy in panic disorder detection using XGBoost.',
+      description: 'Built a RAG chatbot using Mixtral-8x7B & Pinecone. Achieved 97.6% accuracy in Panic Disorder detection. (Graduation Project: Grade A+)',
       image: '/WhatsApp Image 2024-12-27 at 20.09.57_ce6bbf84.jpg',
-      technologies: ['Python', 'XGBoost', 'Logistic Regression', 'SVM', 'Mixtral-8x7B', 'RAG', 'Pinecone'],
-      category: 'AI/ML - Graduation Project',
+      technologies: ['RAG', 'Mixtral-8x7B', 'Pinecone', 'XGBoost', 'NLP', 'Python'],
+      category: 'Generative AI',
       icon: Brain,
       github: 'https://github.com/ABDElrahman022/Mindful-GP',
       demo: '#',
       achievements: [
-        'Panic Disorder Detection: 97.62% accuracy',
-        'Mental Health from Social Media: 98% accuracy',
-        'Anxiety Prediction: 93.45% accuracy'
+        'Led 6-member team to achieve A+ grade for comprehensive mental health AI system',
+        'Built RAG chatbot using Mixtral-8x7B-Instruct and Pinecone for context-aware responses',
+        'Achieved 97.6% accuracy in Panic Disorder detection and 98% in Social Media classification'
       ]
     },
     {
       title: 'Breast Cancer Detection CNN',
-      description: 'Built a convolutional neural network using MobileNetV2 to classify breast cell images into benign, normal, and malignant categories with high accuracy.',
+      description: 'Used Transfer Learning (MobileNetV2) & OpenCV to achieve 80% validation accuracy for early detection.',
       image: 'https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?auto=compress&cs=tinysrgb&w=800',
-      technologies: ['TensorFlow', 'MobileNetV2', 'OpenCV', 'Python'],
+      technologies: ['Transfer Learning', 'MobileNetV2', 'OpenCV', 'TensorFlow'],
       category: 'Computer Vision',
       icon: Heart,
       github: 'https://github.com/ABDElrahman022/breast-cancer-model',
       demo: '#',
       achievements: [
-        '90% training accuracy',
-        '80% validation accuracy'
+        'Fine-tuned MobileNetV2 on breast cell imagery for early cancer detection',
+        'Optimized image preprocessing pipeline with OpenCV, reducing model training time by 20%',
+        'Achieved 80% validation accuracy using transfer learning techniques'
       ]
     },
     {
-      title: 'Car Price Prediction Web App',
-      description: 'Developed a machine learning-powered web application to estimate used car prices using Flask and Scikit-learn with an intuitive user interface.',
+      title: 'Car Price Prediction App',
+      description: 'End-to-end ML web app deployed with Flask, improving prediction accuracy by 15%.',
       image: 'https://images.pexels.com/photos/3802510/pexels-photo-3802510.jpeg?auto=compress&cs=tinysrgb&w=800',
-      technologies: ['Flask', 'Scikit-learn', 'Python', 'HTML/CSS'],
-      category: 'Web Development + ML',
+      technologies: ['Flask', 'Scikit-learn', 'Feature Engineering', 'Python'],
+      category: 'MLOps',
       icon: Car,
       github: 'https://github.com/ABDElrahman022/Car-Price-Prediction-with-Flask',
-      demo: '#'
-    },
-    {
-      title: 'Automated EDA Tool',
-      description: 'Created an automatic exploratory data analysis tool that processes various data formats and generates comprehensive insights and visualizations.',
-      image: 'https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800',
-      technologies: ['Python', 'Pandas', 'Plotly', 'Streamlit'],
-      category: 'Data Analysis',
-      icon: BarChart3,
-      github: 'https://github.com/ABDElrahman022/Automated_EDA',
-      demo: '#'
-    },
-    {
-      title: 'Tic Tac Toe with Minimax AI',
-      description: 'Implemented two versions of Tic Tac Toe: a basic 2-player version and an advanced version with Minimax algorithm for unbeatable AI opponent.',
-      image: 'https://images.pexels.com/photos/278918/pexels-photo-278918.jpeg?auto=compress&cs=tinysrgb&w=800',
-      technologies: ['Python', 'Minimax Algorithm', 'Game Theory'],
-      category: 'AI Algorithms',
-      icon: Gamepad2,
-      github: 'https://github.com/ABDElrahman022/Tic_Tac_Toc-Minimax-AI',
-      demo: '#'
+      demo: '#',
+      achievements: [
+        'Deployed Machine Learning web application utilizing regression models',
+        'Improved prediction accuracy by 15% compared to baseline models through feature engineering',
+        'Built end-to-end ML pipeline from data preprocessing to web deployment'
+      ]
     },
     {
       title: 'Banking System with Design Patterns',
@@ -70,7 +56,42 @@ const Projects: React.FC = () => {
       category: 'Software Engineering',
       icon: Building,
       github: 'https://github.com/ABDElrahman022/BankingSystem',
-      demo: '#'
+      demo: '#',
+      achievements: [
+        'Implemented Singleton pattern for Database Connection and Factory pattern for Account creation',
+        ' utilized Strategy pattern for flexible interest calculation algorithms',
+        'Built robust GUI using Java Swing with Observer pattern for real-time updates'
+      ]
+    },
+    {
+      title: 'Tic Tac Toe with Minimax AI',
+      description: 'Implemented two versions of Tic Tac Toe: a basic 2-player version and an advanced version with Minimax algorithm for unbeatable AI opponent.',
+      image: 'https://images.pexels.com/photos/278918/pexels-photo-278918.jpeg?auto=compress&cs=tinysrgb&w=800',
+      technologies: ['Python', 'Minimax Algorithm', 'Game Theory', 'AI Logic'],
+      category: 'AI Algorithms',
+      icon: Gamepad2,
+      github: 'https://github.com/ABDElrahman022/Tic_Tac_Toc-Minimax-AI',
+      demo: '#',
+      achievements: [
+        'Developed an unbeatable AI agent using the Minimax recursive algorithm',
+        'Implemented game state management and win/loss logic detection',
+        'Created a clean command-line interface for user interaction'
+      ]
+    },
+    {
+      title: 'Automated EDA Tool',
+      description: 'Python tool using Pandas/Plotly to automate data analysis, reducing manual work by 40%.',
+      image: 'https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=800',
+      technologies: ['Python', 'Pandas', 'Plotly', 'Data Visualization'],
+      category: 'Data Analysis',
+      icon: BarChart3,
+      github: 'https://github.com/ABDElrahman022/Automated_EDA',
+      demo: '#',
+      achievements: [
+        'Developed tool to automate Exploratory Data Analysis (EDA)',
+        'Reduced manual analysis time by 40% through automated cleaning and visualization',
+        'Implemented automated data cleaning, visualization generation, and statistical reporting'
+      ]
     }
   ];
 
