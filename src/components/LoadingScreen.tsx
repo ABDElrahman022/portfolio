@@ -40,7 +40,7 @@ const LoadingScreen: React.FC = () => {
           transition={{ delay: 0.4 }}
           className="text-purple-300 text-lg"
         >
-          Software Engineer
+          AI Engineer & Tech Educator
         </motion.p>
         
         <motion.div
