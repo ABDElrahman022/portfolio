@@ -5,49 +5,44 @@ import { Briefcase, Calendar, MapPin, Users, Award } from 'lucide-react';
 const Experience: React.FC = () => {
   const experiences = [
     {
+      title: 'Coding Instructor for Schools',
+      company: 'iSchool',
+      location: 'Alexandria, Egypt',
+      period: 'Sep 2025 - Present',
+      description: [
+        // التعديل الأول: تصحيح جملة التكريم لتكون "مع الفريق" وليست "لقيادة الفريق"
+        'Recognized as a "Top Performer" and honored with the team for achieving the highest number of student projects',
+        'Delivering immersive AI curricula and integrating technology into school paths for students aged 7–18',
+        'Fostering computational thinking and translating complex AI concepts into interactive learning experiences'
+      ],
+      technologies: ['AI', 'Python', 'Educational Technology', 'Team Collaboration'],
+      type: 'Professional Experience'
+    },
+    {
+      title: 'Tutor (Project Based)',
+      company: 'iSchool',
+      location: 'Egypt (Hybrid)',
+      period: 'Jul 2025 - Sep 2025',
+      description: [
+        // التعديل الثاني: ذكر الدرجات بدقة كما في الـ CV
+        'Maintained a 99% average Quality Assurance score across 5 evaluations (Scores: 100%, 100%, 99%, 99%, 97%)',
+        'Guided Grade 4 students to a 95% project completion rate through interactive, project-based learning methods',
+        'Developed and delivered engaging programming lessons focusing on algorithms, loops, and conditionals'
+      ],
+      technologies: ['Project-Based Learning', 'Quality Assurance', 'App Lab', 'Student Mentorship'],
+      type: 'Professional Experience'
+    },
+    {
       title: 'AI Core Team Member',
       company: 'Google Developer Student Clubs (GDSC)',
-      location: 'Alexandria, Egypt',
+      location: 'Beni Suef, Egypt',
       period: '2023 - 2024',
       description: [
-        'Led AI workshops and mentored students in machine learning concepts',
-        'Organized technical events including The Matrix Summit at Badr University in Cairo',
-        'Developed educational content for AI and machine learning topics',
-        'Collaborated with team members to promote AI literacy among students',
-        'Facilitated hands-on coding sessions and project development'
+        'Delivered workshops to 200+ students and increased club participation by 35%',
+        'Facilitated cross-university AI collaboration by organizing and speaking at The Matrix Summit'
       ],
-      technologies: ['Python', 'Machine Learning', 'TensorFlow', 'Workshop Development', 'Mentoring'],
-      type: 'Volunteer Leadership'
-    },
-    {
-      title: 'Skills Development Program Participant',
-      company: 'UNICEF & Enactus Egypt',
-      location: 'Egypt',
-      period: '2022',
-      description: [
-        'Participated in comprehensive skills development program',
-        'Developed leadership and project management capabilities',
-        'Engaged in community service and social impact projects',
-        'Enhanced communication and teamwork skills',
-        'Contributed to sustainable development initiatives'
-      ],
-      technologies: ['Leadership', 'Project Management', 'Community Engagement', 'Social Impact'],
-      type: 'Professional Development'
-    },
-    {
-      title: 'Machine Learning Project Leader',
-      company: 'Academic Projects',
-      location: 'Alexandria, Egypt',
-      period: '2023 - 2024',
-      description: [
-        'Led development of "Mindful" graduation project achieving A+ grade',
-        'Managed 7-member team through complete project lifecycle',
-        'Developed AI-powered psychological assessment tools with 97.62% accuracy',
-        'Implemented RAG-based chatbot using Mixtral-8x7B model',
-        'Presented project findings and technical documentation'
-      ],
-      technologies: ['Python', 'XGBoost', 'TensorFlow', 'RAG', 'Pinecone', 'Team Leadership'],
-      type: 'Academic Leadership'
+      technologies: ['Python', 'Machine Learning', 'TensorFlow', 'Workshop Development', 'Public Speaking'],
+      type: 'Leadership & Education'
     }
   ];
 
@@ -165,7 +160,7 @@ const Experience: React.FC = () => {
                 Leadership & Impact
               </h3>
               <p className="text-gray-300 text-base sm:text-lg max-w-3xl mx-auto leading-relaxed">
-                Through my experience in leading AI projects and mentoring fellow students, 
+                Through my experience in building technical teams and mentoring fellow students, 
                 I've developed strong leadership skills and a passion for sharing knowledge. 
                 I believe in the power of collaboration and community building in advancing 
                 AI and machine learning education.
