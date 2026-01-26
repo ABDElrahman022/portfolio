@@ -65,10 +65,19 @@ const Hero: React.FC = () => {
 
           <motion.h2
             variants={itemVariants}
-            className="text-2xl md:text-3xl text-purple-300 mb-6 font-light"
+            className="text-2xl md:text-3xl text-purple-300 mb-4 font-light"
           >
-            Entry-Level Machine Learning Engineer
+            AI Engineer & Tech Educator | Building Scalable AI Systems & Empowering Future Innovators
           </motion.h2>
+
+          <motion.div
+            variants={itemVariants}
+            className="flex items-center justify-center text-yellow-400 mb-6"
+          >
+            <span className="bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent font-semibold text-lg">
+              🏆 Distinction with Honors - Top of Class Graduate
+            </span>
+          </motion.div>
 
           <motion.div
             variants={itemVariants}
@@ -82,9 +91,11 @@ const Hero: React.FC = () => {
             variants={itemVariants}
             className="text-xl text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed"
           >
-            Passionate Machine Learning Engineer with expertise in AI model development, 
-            data analysis, and creating intelligent solutions. Experienced in Python, 
-            TensorFlow, and modern ML frameworks.
+            {/* تم التعديل هنا: تصحيح اسم الشهادة ليكون Computers and Information Technology */}
+            High-achieving <span className="text-white font-medium">Computers and Information Technology Graduate</span> (Distinction with Honors) 
+            specializing in Generative AI, MLOps, and Data Science. I build advanced AI systems using RAG, LLMs, 
+            and Azure while translating complex concepts into interactive learning experiences. Proven track record 
+            of 97.6% model accuracy in technical projects and 99% quality assurance score in teaching career.
           </motion.p>
 
           <motion.div
@@ -102,7 +113,7 @@ const Hero: React.FC = () => {
             </motion.a>
 
             <motion.a
-              href="https://drive.google.com/file/d/1J44Y9_Ov_lYxHd__ah3fdk2GD_LMfsJj/view?usp=drive_link"
+              href="https://drive.google.com/file/d/13PoTLFEjIcaue-cG7FrPs9HEvNqQN0hm/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
