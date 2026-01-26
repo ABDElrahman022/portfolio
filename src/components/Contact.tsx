@@ -48,7 +48,7 @@ const Contact: React.FC = () => {
     {
       icon: Phone,
       label: 'Phone',
-      value: '+201203625184',
+      value: '+20 120 362 5184', // تم تعديل التنسيق ليكون مقروءاً
       href: 'tel:+201203625184'
     },
     {
@@ -114,8 +114,9 @@ const Contact: React.FC = () => {
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-purple-500 to-pink-500 mx-auto rounded-full" />
             <p className="text-gray-300 text-lg mt-6 max-w-2xl mx-auto">
-              I'm always open to discussing new opportunities in machine learning, 
-              AI projects, or collaborating on innovative solutions. Let's connect!
+              I'm seeking AI Engineer opportunities where I can build scalable AI systems while contributing 
+              to tech education initiatives. Let's discuss how I can bring both technical excellence and 
+              educational impact to your organization!
             </p>
           </motion.div>
 
@@ -128,9 +129,10 @@ const Contact: React.FC = () => {
                   Let's Talk
                 </h3>
                 <p className="text-gray-300 text-lg mb-8">
-                  Whether you have a machine learning project in mind, want to collaborate on AI research, 
-                  or just want to discuss the latest in artificial intelligence, I'd love to hear from you. 
-                  Feel free to reach out through any of the channels below.
+                  Whether you're looking for an AI Engineer who can build production-ready systems, 
+                  develop educational AI curricula, or lead technical teams, I'd love to hear from you. 
+                  Let's explore how my dual expertise in AI development and tech education can add value 
+                  to your organization.
                 </p>
               </div>
 
@@ -221,7 +223,8 @@ const Contact: React.FC = () => {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-lg text-white placeholder-gray-400 focus:border-purple-500 focus:outline-none transition-colors duration-300"
-                    placeholder="ML Project Collaboration"
+                    // تم إصلاح التكرار هنا: اخترنا الجملة التي تجمع بين الاثنين
+                    placeholder="AI Engineer Position / Tech Education Collaboration"
                   />
                 </div>
 
@@ -237,7 +240,8 @@ const Contact: React.FC = () => {
                     required
                     rows={6}
                     className="w-full px-4 py-3 bg-slate-800/50 border border-slate-700 rounded-lg text-white placeholder-gray-400 focus:border-purple-500 focus:outline-none transition-colors duration-300 resize-none"
-                    placeholder="Tell me about your ML project"
+                    // تم إصلاح التكرار هنا أيضاً
+                    placeholder="Tell me about your AI Engineer position or tech education opportunities!"
                   />
                 </div>
 
