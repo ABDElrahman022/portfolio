@@ -4,19 +4,20 @@ import { GraduationCap, Calendar, MapPin, Award, BookOpen } from 'lucide-react';
 const Education: React.FC = () => {
   const education = [
     {
-      degree: 'Bachelor of Information Technology',
+      // التعديل الأول: تصحيح اسم الشهادة ليكون شاملاً وقوياً
+      degree: "Bachelor's Degree in Computers and Information Technology",
       institution: 'Egyptian E-Learning University (EELU)',
       location: 'Alexandria, Egypt',
       period: '2021 - 2025',
-      description: 'Graduated with a Bachelor\'s degree in Computers and Information Technology, with a focus on Artificial Intelligence, and Machine Learning.',
+      description: 'Specialized in IT with a graduation project focused on AI, predictive analytics, and chatbot systems.',
       achievements: [
-        'GPA: 3.79/4.0',
-        'Faculty of Computers and Information',
-        'Specialization in AI and Machine Learning',
-        'Led graduation project "Mindful" achieving A+ grade'
+        'Ranked 1st in Class — Grade: Excellent with Honors (GPA 3.79/4.0)',
+        'Faculty of Computers and Information Technology',
+        'Graduation project focused on AI, predictive analytics, and chatbot systems (Grade: A+)',
+        'Specialized in Artificial Intelligence and Data Science'
       ],
       gpa: '3.79/4.0',
-      status: 'Graduated – Class of 2025'
+      status: 'Distinction with Honors – Top of Class'
     }
   ];
 
@@ -24,29 +25,29 @@ const Education: React.FC = () => {
     {
       title: 'Machine Learning Engineer',
       issuer: 'Digital Egypt Pioneers (Microsoft)',
-      date: 'Apr 2024 - Oct 2024',
-      skills: ['Advanced ML', 'Deep Learning', 'MLOps', 'Azure ML']
+      date: 'Oct 2024',
+      skills: ['Azure ML', 'ML Pipelines', 'Model Deployment', 'MLOps']
     },
     {
       title: 'Machine Learning',
       issuer: 'Electro Pi',
       date: 'Jul 2023 - Feb 2024',
-      skills: ['Python', 'Scikit-learn', 'Data Analysis', 'Model Development']
+      skills: ['Classification', 'Regression', 'Predictive Analytics', 'Production Systems']
     },
-    {
-      title: 'IoT and Artificial Intelligence',
-      issuer: 'National Telecommunication Institute (NTI)',
-      date: 'Sep 2023 - Oct 2023',
-      skills: ['IoT Systems', 'AI Integration', 'Edge Computing', 'Smart Devices']
-    }
   ];
 
   const certifications = [
     {
       title: 'Machine Learning Engineer',
-      issuer: 'Digital Egypt Pioneers Program (Microsoft)',
+      issuer: 'Digital Egypt Pioneers (Microsoft)',
       date: 'Oct 2024',
-      skills: ['Azure ML', 'MLOps', 'Model Deployment']
+      skills: ['Azure ML', 'ML Pipelines', 'Model Deployment', 'MLOps']
+    },
+    {
+      title: 'IT Specialist - Device Configuration and Management',
+      issuer: 'Certiport',
+      date: 'Sep 2024',
+      skills: ['Device Management', 'IT Configuration', 'System Administration']
     },
     {
       title: 'CCNA: Switching, Routing, and Wireless Essentials',
@@ -61,10 +62,16 @@ const Education: React.FC = () => {
       skills: ['Generative AI', 'LLMs', 'AI Applications']
     },
     {
-      title: 'IoT and AI (Digital Egypt Youth)',
-      issuer: 'MCIT',
+      title: 'IoT AI Program',
+      issuer: 'Digital Egypt Youth (MCIT)',
       date: 'Sep 2023',
       skills: ['IoT', 'AI Integration', 'Smart Systems']
+    },
+    {
+      title: 'IoT Fundamentals: Connecting Things',
+      issuer: 'Cisco',
+      date: 'Sep 2023',
+      skills: ['IoT Architecture', 'Connected Devices', 'IoT Protocols']
     },
     {
       title: 'HCIA AI',
@@ -217,9 +224,10 @@ const Education: React.FC = () => {
           <div className="bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-xl p-6 border border-purple-500/20">
             <h3 className="text-xl font-bold text-white mb-4">Lifelong Learning Philosophy</h3>
             <p className="text-gray-300 text-base max-w-3xl mx-auto">
-              As a Machine Learning Engineer, I believe in continuous learning and staying updated 
-              with the latest AI technologies. I actively pursue advanced courses, participate in 
-              AI communities, and contribute to open-source ML projects to expand my expertise.
+              {/* التعديل الثاني: إضافة دور الـ Educator للفلسفة */}
+              As an <span className="text-purple-300 font-semibold">AI Engineer and Tech Educator</span>, I believe in the power of continuous learning 
+              and knowledge sharing. I actively pursue advanced AI technologies not just to build better systems, 
+              but to empower the next generation of innovators through teaching and mentorship.
             </p>
           </div>
         </div>
