@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code2, Heart, Github, Linkedin, Mail } from 'lucide-react';
+import { Code2, Heart, Github, Linkedin, Mail, ArrowUp } from 'lucide-react'; // Added ArrowUp
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -8,17 +8,20 @@ const Footer: React.FC = () => {
   const socialLinks = [
     {
       icon: Github,
+      // التعديل هنا: رابط الجيت هب الصحيح من الـ CV
       href: 'https://github.com/ABDElrahman022',
       label: 'GitHub'
     },
     {
       icon: Linkedin,
-      href: 'https://www.linkedin.com/in/abdelrahman-muhammed/',
+      // التعديل هنا: رابط لينكد إن الصحيح
+      href: 'https://linkedin.com/in/abdelrahman-muhammed',
       label: 'LinkedIn'
     },
     {
       icon: Mail,
-      href: 'mailto:a.muhamed@outlook.com',
+      // التعديل هنا: الإيميل الرسمي الموجود في الـ CV
+      href: 'mailto:a.muhmed@outlook.com',
       label: 'Email'
     }
   ];
@@ -40,9 +43,10 @@ const Footer: React.FC = () => {
               <Code2 className="w-8 h-8 text-purple-400" />
               <span className="text-2xl font-bold text-white">AbdElrahman</span>
             </motion.div>
-            <p className="text-gray-400 max-w-xs">
-              Software Engineer passionate about creating innovative solutions 
-              with modern technologies.
+            <p className="text-gray-400 max-w-xs mx-auto md:mx-0">
+              {/* التعديل هنا: الوصف متطابق مع الـ Persona الجديدة */}
+              AI Engineer & Tech Educator passionate about building scalable AI systems 
+              and empowering future innovators.
             </p>
           </div>
 
@@ -81,7 +85,7 @@ const Footer: React.FC = () => {
                     }
                   }}
                   whileHover={{ x: -5 }}
-                  className="block text-gray-400 hover:text-purple-400 transition-colors duration-300 mx-auto md:mx-0"
+                  className="block text-gray-400 hover:text-purple-400 transition-colors duration-300 mx-auto md:mx-0 md:ml-auto"
                 >
                   {link}
                 </motion.button>
@@ -121,7 +125,7 @@ const Footer: React.FC = () => {
             animate={{ y: [0, -2, 0] }}
             transition={{ duration: 1.5, repeat: Infinity }}
           >
-            ↑
+            <ArrowUp className="w-5 h-5" />
           </motion.div>
         </motion.button>
       </div>
