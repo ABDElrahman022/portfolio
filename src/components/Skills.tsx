@@ -4,75 +4,49 @@ import { Brain, Code, Database, Cloud, BarChart3, Wrench } from 'lucide-react';
 const Skills: React.FC = () => {
   const skillCategories = [
     {
-      icon: Brain,
-      title: 'Machine Learning & AI',
+      icon: Brain, 
+      title: 'AI & Machine Learning',
       skills: [
-        { name: 'Python', level: 95 },
-        { name: 'TensorFlow', level: 90 },
-        { name: 'Scikit-learn', level: 85 },
-        { name: 'XGBoost', level: 80 },
-        { name: 'OpenCV', level: 75 },
-        { name: 'LangChain', level: 70 }
-      ]
-    },
-    {
-      icon: BarChart3,
-      title: 'Data Science & Analytics',
-      skills: [
-        { name: 'Pandas', level: 90 },
-        { name: 'NumPy', level: 85 },
-        { name: 'Plotly', level: 80 },
-        { name: 'Streamlit', level: 75 },
-        { name: 'Jupyter', level: 90 },
-        { name: 'Statistical Analysis', level: 80 }
+        { name: 'NLP & RAG', level: 95 },
+        { name: 'LLMs & Generative AI', level: 90 },
+        { name: 'TensorFlow', level: 85 },
+        { name: 'Azure ML', level: 80 },
+        { name: 'Computer Vision', level: 85 },
+        { name: 'MLOps', level: 80 }
       ]
     },
     {
       icon: Code,
-      title: 'Programming Languages',
+      title: 'Web & Development Tools',
       skills: [
         { name: 'Python', level: 95 },
-        { name: 'C++', level: 80 },
-        { name: 'Java', level: 75 },
-        { name: 'SQL', level: 85 },
-        { name: 'JavaScript', level: 70 },
-        { name: 'R', level: 65 }
-      ]
-    },
-    {
-      icon: Database,
-      title: 'Databases & Storage',
-      skills: [
-        { name: 'MongoDB', level: 80 },
-        { name: 'PostgreSQL', level: 75 },
-        { name: 'MySQL', level: 70 },
-        { name: 'Pinecone', level: 75 },
-        { name: 'Vector Databases', level: 70 },
-        { name: 'Data Warehousing', level: 65 }
-      ]
-    },
-    {
-      icon: Cloud,
-      title: 'Cloud & DevOps',
-      skills: [
-        { name: 'Azure', level: 75 },
-        { name: 'Google Colab', level: 90 },
-        { name: 'Hugging Face', level: 80 },
-        { name: 'Git/GitHub', level: 85 },
+        { name: 'Flask', level: 85 },
+        { name: 'Streamlit', level: 75 },
+        { name: 'Git', level: 90 },
         { name: 'Docker', level: 70 },
-        { name: 'MLOps', level: 65 }
+        { name: 'SQL', level: 85 }
+      ]
+    },
+    {
+      icon: BarChart3,
+      title: 'Data Science',
+      skills: [
+        { name: 'Pandas & NumPy', level: 90 },
+        { name: 'Data Visualization', level: 85 },
+        { name: 'Feature Engineering', level: 85 },
+        { name: 'Statistical Analysis', level: 80 }
       ]
     },
     {
       icon: Wrench,
-      title: 'Frameworks & Tools',
+      title: 'Soft Skills & Leadership',
       skills: [
-        { name: 'Flask', level: 80 },
-        { name: 'Java Swing', level: 75 },
-        { name: 'VS Code', level: 95 },
-        { name: 'Jupyter Notebooks', level: 90 },
-        { name: 'Design Patterns', level: 80 },
-        { name: 'Agile/Scrum', level: 75 }
+        { name: 'Curriculum Development', level: 95 },
+        { name: 'Public Speaking', level: 90 },
+        { name: 'Leadership', level: 90 },
+        { name: 'Mentorship', level: 95 },
+        { name: 'Team Management', level: 85 },
+        { name: 'Technical Writing', level: 80 }
       ]
     }
   ];
@@ -124,9 +98,10 @@ const Skills: React.FC = () => {
           <div className="bg-gradient-to-r from-purple-500/10 to-pink-500/10 rounded-xl p-6 border border-purple-500/20">
             <h3 className="text-xl font-bold text-white mb-4">Continuous Learning</h3>
             <p className="text-gray-300 text-base max-w-3xl mx-auto">
-              As a Machine Learning Engineer, I'm committed to staying at the forefront of AI 
+              {/* التعديل هنا: شمول الجانبين (التقني والتعليمي) */}
+              As an <span className="text-white font-medium">AI Engineer and Educator</span>, I'm committed to staying at the forefront of AI 
               technology. Currently exploring advanced deep learning architectures, MLOps practices, 
-              and emerging AI frameworks to build more intelligent and scalable solutions.
+              and emerging AI frameworks to build more intelligent solutions and share this knowledge effectively.
             </p>
           </div>
         </div>
